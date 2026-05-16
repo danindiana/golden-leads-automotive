@@ -1,0 +1,4 @@
+# Generated lead CSVs (large, regenerate with: python3 golden_leads_automotive.py)
+golden_leads_automotive_*.csv
+__pycache__/
+*.pyc
